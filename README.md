@@ -1,12 +1,40 @@
-# React + Vite
+# 🏠 Real Estate Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive real estate website built with **React.js**, **Tailwind CSS**, and **Vite**. This project provides a clean, user-friendly interface to showcase properties, projects, or real estate services — perfect for agencies, developers, or freelancers building a real estate portfolio site.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Preview
 
-## Expanding the ESLint configuration
+<img width="1918" height="881" alt="image" src="https://github.com/user-attachments/assets/39572c1f-5d7c-4f25-8885-5d317674dc5d" />
+<img width="1919" height="879" alt="image" src="https://github.com/user-attachments/assets/d8b26c29-fb9d-41fe-9bc8-c5e8923bcd2a" />
+<img width="1919" height="872" alt="image" src="https://github.com/user-attachments/assets/f5a940c6-dea8-4dfa-ba34-d73dfc238c6a" />
+<img width="1919" height="876" alt="image" src="https://github.com/user-attachments/assets/ac79906c-0cdb-46ba-8d97-9441d62fff8a" />
+<img width="1919" height="867" alt="image" src="https://github.com/user-attachments/assets/1c9e5c57-c39d-466c-a94d-f23d680dc7a1" />
+<img width="1919" height="451" alt="image" src="https://github.com/user-attachments/assets/9e9c2bb9-0c6a-47fd-89e6-7dcb1139af70" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+---
+
+## 🚀 Features
+
+- 🔍 Explore property listings with ease
+- 🧭 Intuitive navigation and layout
+- 💡 Fully responsive (mobile, tablet, desktop)
+- ⚡ Built using Vite for fast dev and build
+- 🎨 Styled with Tailwind CSS for rapid UI development
+
+---
+
+## 🛠️ Tech Stack
+
+| Tech        | Description                          |
+|-------------|--------------------------------------|
+| React.js    | Front-end library for UI development |
+| Tailwind CSS| Utility-first CSS framework          |
+| Vite        | Fast dev server and bundler          |
+
+---
+
+
